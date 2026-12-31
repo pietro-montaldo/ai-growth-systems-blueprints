@@ -9,13 +9,17 @@ When a source is an export or a paste, not a connector:
 
 ## Email
 
-Search the inbox for the window, page until empty, and dedupe by thread:
+First read the whole inbox for the window, with no search words, and page until empty. Go through every thread by sender, subject and first lines, and open every one written by a real person, in any language. Search words in one language miss leads who write in another. Check archived mail the same way.
+
+Then search as a second net, page until empty, and dedupe by thread:
 - one search per offer with its buying words from settings, excluding promotions,
 - replies to you: subject starting "Re" not from you,
 - what you sent: proposals, quotes, pricing, contracts, invoices,
 - for every open deal with an email: anything from or to that address in the window.
 
 Open every candidate thread in full. Read the latest message in full for anything you will act on. Never skip a thread because its subject or sender looks like marketing: a reply to one of your own automated emails (an abandoned-checkout or "holding a spot for you" email from your course platform) is a warm buyer. Open every thread that is a reply to your own automated email, and every thread where you replied, whatever the subject. Your own addresses (settings) count as you.
+
+**Hidden mail.** Some email tools hide spam or other messages and only say how many. Put that number under "Not checked" and ask the person to look in spam. Never say all email was checked when some was hidden.
 
 No email connector: ask the person to paste the threads that matter, or to forward them to a folder you can read. Say in the report that email was pasted, not searched.
 

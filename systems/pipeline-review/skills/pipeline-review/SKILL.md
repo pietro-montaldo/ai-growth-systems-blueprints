@@ -2,7 +2,7 @@
 name: pipeline-review
 description: "{{YOUR_NAME}}'s weekly pipeline run for {{BUSINESS}}, action first: reviews the last 7 days of inbound ({{CHANNELS}}), new buyers and signed deals, and every open deal in your CRM. It makes every CRM change it is sure of (new deals, field updates, forward stage moves, Won with proof of payment, Lost only on an explicit no) and ends with a report of what it did plus a numbered list of decisions. Use for \"review my inbound\", \"update the CRM\", \"move my pipeline\", \"who reached out\", \"who bought\", \"which deals need a nudge\", or the weekly scheduled run. Not for post-call follow-ups or prospecting new people, and it never sends anything."
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Pipeline review
@@ -40,7 +40,7 @@ Settings (your CRM, the fields you want kept current, your stages, your rules, w
 
 **1. Load the open pipeline.** Query every CRM table for rows not at a won or lost stage. Keep the fields in the field map (name, email, LinkedIn, company, stage, last contact, next step and the others you picked). Also keep a light list of won and lost rows to catch people who come back. With a connector, query with filters; never read a table whole. A spreadsheet or CSV is read whole, and backed up before the first write of each run.
 
-**2. Collect the last 7 days** from {{CHANNELS}}, per `references/collect.md`. Open every candidate thread in full before classifying: search results often miss the latest message. On a big week (about 40 threads or more), hand each channel to a subagent and ask for a compact table back.
+**2. Collect the last 7 days** from {{CHANNELS}}, per `references/collect.md`. Read every email from a real person, in any language, not only what search words find. Open every candidate thread in full before classifying: search results often miss the latest message. On a big week (about 40 threads or more), hand each channel to a subagent and ask for a compact table back.
 
 **3. Classify each person** (merge channels; one person counts once):
 - **Bucket:** opportunity (by offer), flagged, or noise.
@@ -56,7 +56,7 @@ List existing drafts so you never offer a draft for a thread that already has on
 
 **6. Buyer sweep** per `references/buyer-sweep.md`: everyone who bought in the window, from {{BUYER_PROOF}}, matched to the CRM and moved to won with proof.
 
-**7. Report** per `references/report.md`, numbered across sections. Interactive run: then ask which decisions to apply and which drafts to write, and do exactly that. Scheduled run: end with the report and one notification with the counts, the changes made and the decisions waiting.
+**7. Report** per `references/report.md`, hot deals first, numbered across sections. Interactive run: then ask which decisions to apply and which drafts to write, and do exactly that. Scheduled run: end with the report and one notification with the counts, the changes made and the decisions waiting.
 
 **8. Drafts,** only the ones picked, per `references/report.md`.
 
